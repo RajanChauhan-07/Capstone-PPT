@@ -20,16 +20,17 @@ function Rise({ children, delay = 0, className = "" }: { children: ReactNode; de
   );
 }
 
-// Vivid motion blur glows against the near black.
 const WORK = [
-  { name: "Afterglow", line: "Identity and site for a night of dance, built around one long exposure.", photo: "violet-blur" },
-  { name: "Heat", line: "A booking site for a movement studio, with classes that fill themselves.", photo: "orange-dancers" },
-  { name: "Turn", line: "Season pages for a folk dance company, from the poster to the box office.", photo: "spinning-dress" },
-  { name: "Green Room", line: "A casting agency site that opens on the reel and gets out of the way.", photo: "green-dancer" },
-  { name: "Tide", line: "A swimwear shop that feels like the last hour on the beach.", photo: "beach-blur" },
-  { name: "Encore", line: "Listings and tickets for a dance hall, readable from the back row.", photo: "stage-dancers" },
-  { name: "Night Market", line: "Maps, stalls and opening times for a city market after dark.", photo: "neon-crowd" },
-  { name: "Procession", line: "A fashion lookbook told in long exposures, one frame at a time.", photo: "yellow-walk" },
+  { name: "RAGFlow Engine", line: "Where we dump the messy PDFs so our AI actually knows what it’s talking about.", photo: "ragflow-engine" },
+  { name: "Document Chunking", line: "RAGFlow splits the Mumbai district report into text and table chunks for retrieval.", photo: "document-chunking" },
+  { name: "Checking Extracted Text", line: "Compare the original topography page with the extracted text to check reading order.", photo: "extracted-text" },
+  { name: "Hybrid Retrieval Test", line: "Test how keyword and vector search rank passages for a question about Mumbai’s area.", photo: "hybrid-retrieval" },
+  { name: "Cited Analytical Answer", line: "The answer cites the report and flags a 0.08 km² difference between the calculated and reported areas.", photo: "cited-answer" },
+  { name: "RAGFlow Architecture", line: "See how the web interface connects to the services for ingestion, search, and storage.", photo: "ragflow-architecture" },
+  { name: "Analytical Test Results", line: "The cited answer passed all five numerical checks and took 3.4 seconds.", photo: "analytical-results" },
+  { name: "Naive vs. Agentic RAG", line: "In this comparison, agentic RAG cut response time by 41.3% and token use by 35.7%, with both scoring 4/4.", photo: "rag-comparison" },
+  { name: "Mumbai Ward Map", line: "The map groups Mumbai’s 24 wards into three regions and shows when verified population records are unavailable.", photo: "mumbai-ward-map" },
+  { name: "Island City Ward Detail", line: "Zoom into nine wards to see their names, boundaries, and postal codes.", photo: "island-city-wards" },
 ];
 
 const ITEMS: ArcItem[] = WORK.map((w) => ({ image: `/images/arc-gallery/${w.photo}.webp`, title: w.name, caption: w.line, href: "#selected-work" }));
@@ -53,8 +54,7 @@ function DemoContent(props: Partial<typeof settings> = {}) {
         <div className="absolute inset-x-0 top-0 mx-auto max-w-[1448px] px-5 pt-[9svh] md:px-8">
           <Rise>
             <h2 className="text-[clamp(2rem,4vw,2.75rem)] leading-[1.09] font-medium tracking-[-0.025em]">
-              Selected Work. <span className="text-[#8e8e93] pointer-coarse:hidden">Scroll or Drag.</span>
-              <span className="hidden text-[#8e8e93] pointer-coarse:inline">Swipe to Browse.</span>
+              Screenshots <span className="text-[#8e8e93]">| Tests Results and Validations.</span>
             </h2>
           </Rise>
         </div>
